@@ -1,0 +1,114 @@
+/* Modern dark-mode styling with rounded corners */
+
+.root {
+    -fx-background-color: #1a1b26;
+    -fx-font-family: "Segoe UI", "SF Pro Text", system-ui, sans-serif;
+    -fx-font-size: 14px;
+}
+
+.top-bar {
+    -fx-background-color: #24283b;
+    -fx-background-radius: 0 0 12 12;
+    -fx-padding: 16;
+}
+
+.search-field {
+    -fx-background-color: #414868;
+    -fx-background-radius: 8;
+    -fx-text-fill: #c0caf5;
+    -fx-prompt-text-fill: #565f89;
+    -fx-font-size: 14px;
+    -fx-padding: 10 14;
+    -fx-border-color: transparent;
+    -fx-background-insets: 0;
+    -fx-highlight-fill: #7aa2f7;
+}
+
+.search-field:focused {
+    -fx-background-color: #414868;
+    -fx-effect: dropshadow(gaussian, #7aa2f7, 8, 0.2, 0, 0);
+}
+
+.unit-toggle {
+    -fx-background-color: #414868;
+    -fx-background-radius: 8;
+    -fx-text-fill: #c0caf5;
+    -fx-font-size: 14px;
+    -fx-padding: 10 18;
+    -fx-min-width: 56;
+}
+
+.unit-toggle:selected {
+    -fx-background-color: #7aa2f7;
+    -fx-text-fill: #1a1b26;
+}
+
+.unit-toggle:hover {
+    -fx-background-color: #565f89;
+}
+
+.unit-toggle:selected:hover {
+    -fx-background-color: #89b4fa;
+}
+
+.center-panel {
+    -fx-background-color: #1a1b26;
+}
+
+.city-label {
+    -fx-text-fill: #c0caf5;
+}
+
+.temp-label {
+    -fx-text-fill: #7dcfff;
+}
+
+.status-label {
+    -fx-text-fill: #a9b1d6;
+}
+
+.loading-label {
+    -fx-text-fill: #565f89;
+    -fx-font-style: italic;
+}
+
+.error-message {
+    -fx-text-fill: #f7768e;
+    -fx-font-size: 14px;
+    -fx-max-width: 360px;
+    -fx-alignment: center;
+}
+
+.weather-icon {
+    -fx-text-fill: #e0af68;
+}
+
+.forecast-box {
+    -fx-spacing: 8;
+}
+
+.forecast-tile {
+    -fx-background-color: #24283b;
+    -fx-background-radius: 10;
+    -fx-min-width: 64;
+    -fx-padding: 10;
+}
+
+.forecast-day {
+    -fx-text-fill: #a9b1d6;
+    -fx-font-size: 12px;
+}
+
+.forecast-icon {
+    -fx-text-fill: #e0af68;
+}
+
+.forecast-temp {
+    -fx-text-fill: #7dcfff;
+    -fx-font-size: 13px;
+}
+
+/* Rounded stage effect via scene background */
+.scene {
+    -fx-background-color: #1a1b26;
+}
